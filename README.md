@@ -4,7 +4,7 @@ Estudante de **Ciência da Computação na UNAMA** (conclusão prevista para 202
 Venho de **suporte de TI e redes** e de **DevOps na AWS**, e estou entrando em **QA de jogos**.
 
 - **Suporte de TI:** 2 anos na CONAB Belém, com hardware, Windows, impressoras, VoIP e rede de domínio
-- **DevOps:** na BoraPará, AWS (ECS, RDS, Redis, CloudFront, ALB), IAM, SSM e GitHub Actions
+- **DevOps:** na BoraPará, AWS (CloudFront, Redis) e configuração de domínios
 - **Agora:** montando um portfólio de testes de jogos com bug reports reais
 
 ### Ferramentas
@@ -12,7 +12,6 @@ Venho de **suporte de TI e redes** e de **DevOps na AWS**, e estou entrando em *
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?logo=oracle&logoColor=white)
